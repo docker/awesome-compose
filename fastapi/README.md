@@ -16,7 +16,9 @@ Project structure:
 ```
 services:
   api:
-    build: .
+    build:
+      context: .
+      target: builder
     container_name: fastapi-application
     environment:
       PORT: 8000
@@ -29,7 +31,7 @@ services:
 ## Deploy with docker compose
 
 ```shell
-docker-compose up -d --build
+docker compose up -d --build
 ```
 ## Expected result
 
