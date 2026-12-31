@@ -1,0 +1,12 @@
+services:
+  enramada-community:
+    image: ghcr.io/sharpccess/enramada-community:v0.84.4
+    ports:
+      - "80:80"
+    environment:
+      - ENRAMADA_DATA_DIR=/var/lib/enramada
+    volumes:
+      - enramada-data:/var/lib/enramada
+
+volumes:
+  enramada-data:
